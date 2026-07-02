@@ -1,0 +1,16 @@
+# vsim -novopt -suppress 12110 tb -l asyn_fifo.log "+testcase=CONCURRENT" 
+# Start time: 19:27:53 on Jun 22,2026
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing C:/Navya/VLSIGURU/asynchrnous_fifo/work.tb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.tb
+# Refreshing C:/Navya/VLSIGURU/asynchrnous_fifo/work.async_fifo
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.async_fifo
+# testcase =  CONCURRENT
+# ** Note: $finish    : tb.v(118)
+#    Time: 8 us  Iteration: 0  Instance: /tb
+# 1
+# Break in Module tb at tb.v line 118
+# End time: 20:18:42 on Jun 22,2026, Elapsed time: 0:50:49
+# Errors: 0, Warnings: 1
